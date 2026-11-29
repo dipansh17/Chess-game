@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "tsc -b && node ./dist/index.js"
+    "build": "tsc -b",
+    "start": "npm run build && node ./dist/index.js",
+    "dev": "npm start",
+    "dev:watch": "tsc -b --watch"
   },
   "keywords": [],
   "author": "",

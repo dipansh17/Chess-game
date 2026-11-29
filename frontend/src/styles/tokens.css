@@ -1,0 +1,123 @@
+:root {
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Modular Type Scale */
+  --text-display: clamp(2.5rem, 4.6vw, 4.125rem);
+  --text-h1: clamp(1.875rem, 3vw, 2.5rem);
+  --text-h2: clamp(1.5rem, 2.2vw, 2rem);
+  --text-h3: 1.1875rem;
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  /* Spacing Scale (4px unit) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* Radii & Motion */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 9999px;
+  --ease-tactile: cubic-bezier(0.2, 0, 0, 1);
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+
+  /* Layout */
+  --container-max: 1280px;
+  --gutter: clamp(1rem, 4vw, 3rem);
+  --nav-height: 68px;
+
+  /* Light Theme: Warm Vellum & Forest Slate */
+  --bg-canvas: #F4F1EA;
+  --bg-surface: #FAF8F3;
+  --bg-recessed: #EAE5DA;
+  --bg-hover: #E3DDD0;
+
+  --ink-primary: #18201C;
+  --ink-secondary: #48544E;
+  --ink-muted: #68736D;
+
+  --border-hairline: rgba(24, 32, 28, 0.14);
+  --border-strong: rgba(24, 32, 28, 0.28);
+
+  --accent-primary: #1B4332;
+  --accent-primary-hover: #255742;
+  --accent-primary-ink: #FAF8F3;
+
+  --accent-signal: #B84A32;
+  --accent-signal-tint: #F7E9E5;
+
+  /* Board Surfaces (Light) */
+  --board-frame: #DCD6C8;
+  --board-light: #EDE9DC;
+  --board-dark: #6D8475;
+  --board-last-light: #DCD3AA;
+  --board-last-dark: #8D9468;
+  --board-check: #C84B31;
+
+  /* Parlor Game Pigments (Muted Architectural) */
+  --pigment-red: #B84A39;
+  --pigment-red-soft: #F3DFDC;
+  --pigment-green: #2F6F55;
+  --pigment-green-soft: #DCEBE4;
+  --pigment-yellow: #BA8E26;
+  --pigment-yellow-soft: #F5ECD4;
+  --pigment-blue: #34618A;
+  --pigment-blue-soft: #DCE6F0;
+
+  --focus-ring: #B84A32;
+}
+
+:root[data-theme="dark"] {
+  --bg-canvas: #121614;
+  --bg-surface: #181E1B;
+  --bg-recessed: #202824;
+  --bg-hover: #28322D;
+
+  --ink-primary: #ECEAE2;
+  --ink-secondary: #B4BDB7;
+  --ink-muted: #88938D;
+
+  --border-hairline: rgba(236, 234, 226, 0.14);
+  --border-strong: rgba(236, 234, 226, 0.28);
+
+  --accent-primary: #C8DDD0;
+  --accent-primary-hover: #DCECE2;
+  --accent-primary-ink: #121614;
+
+  --accent-signal: #DE6F56;
+  --accent-signal-tint: #31201C;
+
+  /* Board Surfaces (Dark) */
+  --board-frame: #27302B;
+  --board-light: #D7D3C5;
+  --board-dark: #4B6256;
+  --board-last-light: #B8AF7D;
+  --board-last-dark: #6C784E;
+  --board-check: #DE6F56;
+
+  /* Parlor Game Pigments (Dark Mode Adjusted) */
+  --pigment-red: #D46553;
+  --pigment-red-soft: #35211E;
+  --pigment-green: #4C9476;
+  --pigment-green-soft: #1D3129;
+  --pigment-yellow: #D2A842;
+  --pigment-yellow-soft: #332B19;
+  --pigment-blue: #5A8AB5;
+  --pigment-blue-soft: #1D2A36;
+
+  --focus-ring: #E37E67;
+}
