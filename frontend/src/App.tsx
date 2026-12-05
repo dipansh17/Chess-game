@@ -7,7 +7,7 @@ import SnakeLadder from './screens/SnakeLadder'
 function App() {
   return (
     <div>
-    <BrowserRouter basename="/Chess-game">
+    <BrowserRouter basename="/">
     <Routes>
       <Route path="/" element={<Landing/>}></Route>
       <Route path="/game" element={<Game/>}></Route>
