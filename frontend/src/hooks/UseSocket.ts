@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 // import {WS_URL} from "../../urls.ts"
-const WS_URL=import.meta.env.VITE_WS_URL || "ws://localhost:8080";
+const WS_URL=import.meta.env.VITE_WS_URL || "wss://chess-game-production-059fd9e6.up.railway.app";
 const UseSocket = () => {
     const [socket,setSocket]=useState<WebSocket | null>(null);
     

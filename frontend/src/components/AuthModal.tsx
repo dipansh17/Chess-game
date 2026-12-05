@@ -1,7 +1,7 @@
 import { Dialog } from "./Dialog";
 import { AuthUser } from "../hooks/UseAuth";
 
-const BACKEND_HTTP = import.meta.env.VITE_API_URL || "http://localhost:8080";
+const BACKEND_HTTP = import.meta.env.VITE_API_URL || "https://chess-game-production-059fd9e6.up.railway.app";
 
 interface AuthModalProps {
   open: boolean;
