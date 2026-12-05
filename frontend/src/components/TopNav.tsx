@@ -85,10 +85,10 @@ export const TopNav = ({ user, onOpenAuth, actionLabel, onAction }: TopNavProps)
                 {actionLabel}
               </button>
             ) : (
-              onOpenAuth && (
+              user && onOpenAuth && (
                 <button type="button" className="account-btn" onClick={onOpenAuth}>
-                  {user?.avatar && <img className="account-avatar" src={user.avatar} alt="" />}
-                  <span>{user ? user.name : "Sign in"}</span>
+                  {user.avatar && <img className="account-avatar" src={user.avatar} alt="" />}
+                  <span>{user.name}</span>
                 </button>
               )
             )}
